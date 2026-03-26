@@ -1,0 +1,23 @@
+# General
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Python/Backend
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/env/
+backend/chroma_db/
+backend/uploads/
+backend/sessions/
+backend/logs/
+
+# Node/Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.npm/
